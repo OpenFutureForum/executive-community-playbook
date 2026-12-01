@@ -75,3 +75,7 @@ Run `npm test` before contributing. The test suite validates static output, meta
 ## Citation
 
 Newlands, Murray, and Open Future Forum. *Executive Community Playbook*. Version 1.1.0, 2026. https://openfutureforum.github.io/executive-community-playbook/
+
+## Speaker planning resources
+
+[Executive Keynotes speaker directory](templates/executive-keynotes/README.md) — browse speakers by subject and compare session ideas for your event.
